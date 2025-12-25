@@ -1,11 +1,20 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Negin Azadi Management App
 
-  <h1>Built with AI Studio</h2>
+Luxury Management Portal for Negin Azadi Health Center.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Installation on Easypanel
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+1. Create a new Service in Easypanel.
+2. Select **Git** as the source.
+3. Link your repository.
+4. Set the **Build Method** to `Docker` (it will use the provided Dockerfile).
+5. Add the following Environment Variables in the **Environment** tab:
+   - `NEXT_PUBLIC_FIREBASE_API_KEY`
+   - `NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN`
+   - `NEXT_PUBLIC_FIREBASE_PROJECT_ID`
+   - `NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET`
+   - `NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID`
+   - `NEXT_PUBLIC_FIREBASE_APP_ID`
+   - `API_KEY` (Your Google Gemini API Key)
+6. Deploy!

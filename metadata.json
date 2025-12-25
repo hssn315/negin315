@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of پنل اصلی نگین ازادی",
+  "description": "A luxury, professional management application for SEO worklogs, research papers, and managerial commands with Gemini AI integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
